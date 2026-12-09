@@ -7,26 +7,12 @@ An end-to-end Business Intelligence and root-cause analytics solution analyzing 
 
 ---
 
-# Amazon Last-Mile Delivery | Executive Control Tower (Power BI)
-
-An end-to-end Business Intelligence and root-cause analytics solution analyzing **44,000+ last-mile delivery orders** from the Kaggle Amazon Delivery Dataset to diagnose SLA breaches, fleet efficiency, and operational bottlenecks.
-
-**Author:** Sai Srinivas Uppalapati  
-**Tools:** Power BI Desktop, Power Query (M), DAX, Star Schema Data Modeling
-
----
-
 ## 1. Repository Structure
-```text
-Amazon-Last-Mile-Delivery-PowerBI/
-├── Assets/
-│   ├── page1.png
-│   ├── page2.png
-│   └── modelview.png
-├── Data/
-│   └── amazon_delivery.csv
-├── Amazon_LastMile_Control_Tower.pbix
-└── README.md
+* **`Assets/`** — Dashboard and data model screenshots (`page1.png`, `page2.png`, `modelview.png`)
+* **`Data/`** — Raw logistics dataset (`amazon_delivery.csv`)
+* **`Amazon_LastMile_Control_Tower.pbix`** — Interactive Power BI Desktop report and Star Schema model
+* **`README.md`** — Project documentation, methodology, and analytical findings
+
 ---
 
 ## 2. Business Problem
@@ -39,7 +25,7 @@ Last-mile logistics operations experienced an overall **SLA Breach Rate of 51.20
 * **ETL & Cleaning (Power Query):** Standardized date and timestamp fields, converted text-formatted wait durations (`Pickup_Wait_Mins`) into numeric types, derived delivery hour and day-type attributes, and classified SLA compliance statuses.
 * **Star Schema Design:** Modeled `Fact_deliveries` at the center of five dimension tables (`Dim_Date`, `Dim_area`, `Dim_category`, `Dim_condition`, `Dim_vehicle`) using single-direction `1:*` relationships, supported by a dedicated `_Measures` table for DAX calculations.
 
-![Star Schema Data Model](Assets/star_schema_model.png)
+![Star Schema Data Model](Assets/modelview.png)
 
 ---
 
@@ -48,12 +34,12 @@ Last-mile logistics operations experienced an overall **SLA Breach Rate of 51.20
 ### Page 1: Executive Control Tower
 Tracks high-level KPIs alongside daily volume vs. OTD trends, geographic OTD breakdown, hourly SLA breach spikes, and category-level delivery times.
 
-![Executive Control Tower](Assets/executive_control_tower.png)
+![Executive Control Tower](Assets/page1.png)
 
 ### Page 2: Delay Root-Cause Analysis
 Drills into operational drivers using a Weather × Traffic SLA breach heatmap, traffic delay impact, vehicle fleet OTD comparison, and agent rating performance curves.
 
-![Delay Root-Cause Analysis](Assets/delay_root_cause.png)
+![Delay Root-Cause Analysis](Assets/page2.png)
 
 ---
 
@@ -74,5 +60,5 @@ Drills into operational drivers using a Weather × Traffic SLA breach heatmap, t
 
 ## 7. How to Use
 1. Clone this repository or download `Amazon_LastMile_Control_Tower.pbix`.
-2. Open the file in **Power BI Desktop** (free).
+2. Open the file in **Power BI Desktop**.
 3. Use the top header slicers (**Month**, **Area**, **Day Type**) or click any visual element to cross-filter metrics dynamically across both report pages.
