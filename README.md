@@ -7,19 +7,26 @@ An end-to-end Business Intelligence and root-cause analytics solution analyzing 
 
 ---
 
+# Amazon Last-Mile Delivery | Executive Control Tower (Power BI)
+
+An end-to-end Business Intelligence and root-cause analytics solution analyzing **44,000+ last-mile delivery orders** from the Kaggle Amazon Delivery Dataset to diagnose SLA breaches, fleet efficiency, and operational bottlenecks.
+
+**Author:** Sai Srinivas Uppalapati  
+**Tools:** Power BI Desktop, Power Query (M), DAX, Star Schema Data Modeling
+
+---
+
 ## 1. Repository Structure
 ```text
 Amazon-Last-Mile-Delivery-PowerBI/
 ├── Assets/
-│   ├── executive_control_tower.png        # Page 1: Executive KPI & trend overview
-│   ├── delay_root_cause.png               # Page 2: Root-cause heatmap & operational drivers
-│   └── star_schema_model.png              # 6-table Star Schema data model & DAX measures
+│   ├── page1.png
+│   ├── page2.png
+│   └── modelview.png
 ├── Data/
-│   └── amazon_delivery.csv                # Raw dataset (44,000+ last-mile delivery records)
-├── Amazon_LastMile_Control_Tower.pbix     # Interactive Power BI Desktop report
-└── README.md                              # Project documentation & analytical findings
-```
-
+│   └── amazon_delivery.csv
+├── Amazon_LastMile_Control_Tower.pbix
+└── README.md
 ---
 
 ## 2. Business Problem
